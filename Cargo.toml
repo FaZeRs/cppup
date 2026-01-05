@@ -20,7 +20,7 @@ anyhow = "1.0"                                     # For error handling
 clap = { version = "4.4", features = ["derive"] }  # For CLI argument parsing
 which = "8.0"                                      # For checking if tools are installed
 regex = "1.10"                                     # For version parsing
-handlebars = "6.2"
+handlebars = "6.4"
 serde = { version = "1.0", features = ["derive"] }
 chrono = "0.4"                                     # For getting config directories
 
