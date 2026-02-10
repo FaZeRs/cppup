@@ -19,7 +19,7 @@ inquire = "0.9"                                    # For interactive CLI prompts
 anyhow = "1.0"                                     # For error handling
 clap = { version = "4.4", features = ["derive"] }  # For CLI argument parsing
 which = "8.0"                                      # For checking if tools are installed
-regex = "1.10"                                     # For version parsing
+regex = "1.12"                                     # For version parsing
 handlebars = "6.2"
 serde = { version = "1.0", features = ["derive"] }
 chrono = "0.4"                                     # For getting config directories
